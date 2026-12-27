@@ -1,6 +1,6 @@
 {
   "name": "healthchecks-front",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Beautiful dashboard to use with Healthchecks.io.",
   "private": false,
   "scripts": {
