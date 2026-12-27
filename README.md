@@ -51,7 +51,7 @@ docker run -d -p 3000:3000 \
   ghcr.io/shlomiporush/healthchecks-front:latest
 ```
 
-Replace `latest` with a release version such as `0.1.0` to pin the deployment.
+Replace `latest` with a release version such as `0.1.1` to pin the deployment.
 
 
 
